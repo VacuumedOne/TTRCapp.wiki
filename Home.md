@@ -1,5 +1,5 @@
 Welcome to the TTRCapp wiki!
 
-[サーバサイド概要](https://github.com/VacuumedOne/TTRCapp/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E3%82%B5%E3%82%A4%E3%83%89)
+[サーバサイド概要](https://github.com/VacuumedOne/TTRCapp/wiki/Server-Side)
 
-[クライアントサイド概要]
+[クライアントサイド概要](https://github.com/VacuumedOne/TTRCapp/wiki/Client-Side)
