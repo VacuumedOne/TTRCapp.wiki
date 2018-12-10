@@ -25,6 +25,7 @@ npm start
 
 ### rowingkuramae:Users
 登録したユーザの情報を管理する
+
 |カラム名|型|属性|説明|
 |:---|:---|:---|:---|
 |user_id|INT|NOT NULL, PRIMARY KEY, AUTO_INCREMENT|一意にユーザを決めるためのID。タプルを削除しても増えていく。|
@@ -88,4 +89,5 @@ npm start
 |reps|||回数|
 |||||
 |||||
+
 DB設計はもっと練る必要あり。
