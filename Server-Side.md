@@ -39,7 +39,7 @@ npm start
 |k_firstname|VARCHAR(20)|NOT NULL|漢字表記の名|
 |h_lastname|VARCHAR(20)||ひらがな表記の姓|
 |h_firstname|VARCHAR(20)||ひらがな表記の名|
-|is_active|INT|NOT NULL, DEFAULT 0|現役か否かのフラグ。記録の表示如何に関わる。|
+|is_active|INT|NOT NULL, DEFAULT 1|現役か否かのフラグ。記録の表示如何に関わる。|
 |d_flg|INT|NOT NULL, DEFAULT 0|論理削除のフラグ。基本的にはこちらで削除を行う。|
 
 *権限に入る値は以下の通り。
