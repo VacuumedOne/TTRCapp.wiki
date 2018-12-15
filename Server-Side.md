@@ -29,13 +29,12 @@ npm start
 |カラム名|型|属性|説明|
 |:---|:---|:---|:---|
 |user_id|INT|PRIMARY KEY, NOT NULL, UNIQUE, AUTO_INCREMENT|一意にユーザを決めるためのID。タプルを削除しても増えていく。|
-|user_name|VARCHAR(20)|NOT NULL, UNIQUE|小文字アルファベットのユーザ名|
 |hashed_pw|VARCHAR(45)|NOT NULL|ハッシュ化されたパスワード|
 |sex|VARCHAR(10)|NOT NULL|性別|
 |auth|INT|NOT NULL, DEFAULT 0|権限(*表の下に詳細を記載)|
 |birth_ymd|DATE||生年月日|
-|k_lastname|VARCHAR(20)||漢字表記の姓|
-|k_firstname|VARCHAR(20)||漢字表記の名|
+|k_lastname|VARCHAR(20)|NOT NULL|漢字表記の姓|
+|k_firstname|VARCHAR(20)|NOT NULL|漢字表記の名|
 |h_lastname|VARCHAR(20)||ひらがな表記の姓|
 |h_firstname|VARCHAR(20)||ひらがな表記の名|
 |is_active|INT|NOT NULL, DEFAULT 0|現役か否かのフラグ。記録の表示如何に関わる。|
@@ -56,10 +55,7 @@ npm start
 |カラム名|型|属性|説明|
 |:---|:---:|:---|:---|
 |group_id|INT|NOT NULL, PRIMARY KEY, AUTO_INCREMENT|一意に決定するためのID|
-|group_name|||グループ名|
-|||||
-|||||
-|||||
+|group_disp_name|VARCHAR(20)|NOT NULL|表示用のグループ名。エルゴやウェイトなど。|
 
 ### rowingkuramae:RecordItems
 記録の種目を保持する。*種目とは、2000mやベンチプレスなどを指す。親となるRecordGroupを一つ持つ。
@@ -67,11 +63,9 @@ npm start
 |カラム名|型|属性|説明|
 |:---|:---:|:---|:---|
 |item_id|INT|NOT NULL, PRIMARY KEY, AUTO_INCREMENT|一意に決定するためのID|
-|item_name|||種目名|
-|group_id||FOREIGN KEY|親となるRecordGroupのIDを持つ。|
+|item_name|VARCHAR(20)|NOT NULL|種目名|
+|group_id|INT|NOT NULL, FOREIGN KEY|親となるRecordGroupのIDを持つ。|
 |unit|||単位。記録の単位を入れる。"kg"や"s"などの文字列。|
-|||||
-|||||
 
 *"エルゴ"の"2000m"と"ラン"の"2000m"は異なるタプルに入る。
 
@@ -81,13 +75,12 @@ npm start
 |カラム名|型|属性|説明|
 |:---|:---:|:---|:---|
 |record_id|INT|NOT NULL, PRIMARY KEY, AUTO_INCREMENT|一意に決定するためのID|
-|record_name|||種目名|
-|item_id|||親となるRecordItemのIDを持つ。|
-|player_id|||メニュー等を行った選手のuser_id|
-|registerer_id|||記録を登録した者のuser_id。自分で登録すればplayer_idと一致するが、コックス等に登録してもらうときは一致しない。|
-|result|||結果を入力する。エルゴなら"06:50,00"、ウェイトなら"50"などと入れる。|
-|reps|||回数|
-|||||
-|||||
+|record_name|VARCHAR(20)|NOT NULL|種目名|
+|item_id|INT|NOT NULL, FOREIGN KEY|親となるRecordItemのIDを持つ。|
+|player_id|NOT NULL, FOREIGN KEY||メニュー等を行った選手のuser_id|
+|registerer_id|NOT NULL, FOREIGN KEY||記録を登録した者のuser_id。自分で登録すればplayer_idと一致するが、コックス等に登録してもらうときは一致しない。|
+|result|VARCHAR(50)|NOT NULL|結果を入力する。エルゴなら"06:50,00"、ウェイトなら"50"などと入れる。|
+|reps|INT|DEFAULT 1|回数|
+|attr|JSON||「ダイナミックエルゴ」「マシン」などの属性を付与できる。後からグラフ化するときに、この属性が含まれているかで判別したりする。|
 
 DB設計はもっと練る必要あり。
