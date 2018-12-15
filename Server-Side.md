@@ -23,7 +23,7 @@ npm start
 
 ## データベース設計
 
-### rowingkuramae:Users
+### rowingkuramae:User
 登録したユーザの情報を管理する
 
 |カラム名|型|属性|説明|
@@ -49,7 +49,7 @@ npm start
 
 ---
 
-### rowingkuramae:RecordGroups
+### rowingkuramae:RecordGroup
 記録のグループを保持する。記録のグループとは、例えばエルゴ、ウェイト、体組成などの、グループである。RecordGroupと以下に記載するRecordItemで、一つの種目("エルゴ"の"2000m"など)を一意に決定する。
 
 |カラム名|型|属性|説明|
@@ -57,7 +57,7 @@ npm start
 |group_id|INT|NOT NULL, PRIMARY KEY, AUTO_INCREMENT|一意に決定するためのID|
 |group_disp_name|VARCHAR(20)|NOT NULL|表示用のグループ名。エルゴやウェイトなど。|
 
-### rowingkuramae:RecordItems
+### rowingkuramae:RecordItem
 記録の種目を保持する。*種目とは、2000mやベンチプレスなどを指す。親となるRecordGroupを一つ持つ。
 
 |カラム名|型|属性|説明|
@@ -69,7 +69,7 @@ npm start
 
 *"エルゴ"の"2000m"と"ラン"の"2000m"は異なるタプルに入る。
 
-### rowingkuramae:Records
+### rowingkuramae:Record
 毎回の記録を保持する。
 
 |カラム名|型|属性|説明|
