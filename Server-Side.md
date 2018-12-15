@@ -75,10 +75,9 @@ npm start
 |カラム名|型|属性|説明|
 |:---|:---:|:---|:---|
 |record_id|INT|NOT NULL, PRIMARY KEY, AUTO_INCREMENT|一意に決定するためのID|
-|record_name|VARCHAR(20)|NOT NULL|種目名|
 |item_id|INT|NOT NULL, FOREIGN KEY|親となるRecordItemのIDを持つ。|
-|player_id|NOT NULL, FOREIGN KEY||メニュー等を行った選手のuser_id|
-|registerer_id|NOT NULL, FOREIGN KEY||記録を登録した者のuser_id。自分で登録すればplayer_idと一致するが、コックス等に登録してもらうときは一致しない。|
+|player_id|INT|NOT NULL, FOREIGN KEY|メニュー等を行った選手のuser_id|
+|registerer_id|INT|NOT NULL, FOREIGN KEY|記録を登録した者のuser_id。自分で登録すればplayer_idと一致するが、コックス等に登録してもらうときは一致しない。|
 |result|VARCHAR(50)|NOT NULL|結果を入力する。エルゴなら"06:50,00"、ウェイトなら"50"などと入れる。|
 |reps|INT|DEFAULT 1|回数|
 |attr|JSON||「ダイナミックエルゴ」「マシン」などの属性を付与できる。後からグラフ化するときに、この属性が含まれているかで判別したりする。|
