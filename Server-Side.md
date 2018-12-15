@@ -55,7 +55,7 @@ npm start
 |カラム名|型|属性|説明|
 |:---|:---:|:---|:---|
 |group_id|INT|NOT NULL, PRIMARY KEY, AUTO_INCREMENT|一意に決定するためのID|
-|group_disp_name|VARCHAR(20)|NOT NULL|表示用のグループ名。エルゴやウェイトなど。|
+|group_name|VARCHAR(20)|NOT NULL|表示用のグループ名。エルゴやウェイトなど。|
 
 ### rowingkuramae:RecordItem
 記録の種目を保持する。*種目とは、2000mやベンチプレスなどを指す。親となるRecordGroupを一つ持つ。
