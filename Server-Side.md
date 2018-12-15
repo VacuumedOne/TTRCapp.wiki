@@ -28,18 +28,18 @@ npm start
 
 |カラム名|型|属性|説明|
 |:---|:---|:---|:---|
-|user_id|INT|NOT NULL, PRIMARY KEY, AUTO_INCREMENT|一意にユーザを決めるためのID。タプルを削除しても増えていく。|
-|user_name|||小文字アルファベットのユーザ名|
-|hashed_pw|||ハッシュ化されたパスワード|
-|sex|||性別|
-|auth|||権限(*表の下に詳細を記載)|
-|birth_ymd|||生年月日|
-|k_lastname|||漢字表記の姓|
-|k_firstname|||漢字表記の名|
-|h_lastname|||ひらがな表記の姓|
-|h_firstname|||ひらがな表記の名|
-|is_active|||現役か否かのフラグ。記録の表示如何に関わる。|
-|d_flg|||論理削除のフラグ。基本的にはこちらで削除を行う。|
+|user_id|INT|PRIMARY KEY, NOT NULL, UNIQUE, AUTO_INCREMENT|一意にユーザを決めるためのID。タプルを削除しても増えていく。|
+|user_name|VARCHAR(20)|NOT NULL, UNIQUE|小文字アルファベットのユーザ名|
+|hashed_pw|VARCHAR(45)|NOT NULL|ハッシュ化されたパスワード|
+|sex|VARCHAR(10)|NOT NULL|性別|
+|auth|INT|NOT NULL, DEFAULT 0|権限(*表の下に詳細を記載)|
+|birth_ymd|DATE||生年月日|
+|k_lastname|VARCHAR(20)||漢字表記の姓|
+|k_firstname|VARCHAR(20)||漢字表記の名|
+|h_lastname|VARCHAR(20)||ひらがな表記の姓|
+|h_firstname|VARCHAR(20)||ひらがな表記の名|
+|is_active|INT|NOT NULL, DEFAULT 0|現役か否かのフラグ。記録の表示如何に関わる。|
+|d_flg|INT|NOT NULL, DEFAULT 0|論理削除のフラグ。基本的にはこちらで削除を行う。|
 
 *権限に入る値は以下の通り。
 - 0:unauthorized 操作不可
