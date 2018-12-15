@@ -29,7 +29,9 @@ npm start
 |カラム名|型|属性|説明|
 |:---|:---|:---|:---|
 |user_id|INT|PRIMARY KEY, NOT NULL, UNIQUE, AUTO_INCREMENT|一意にユーザを決めるためのID。タプルを削除しても増えていく。|
+|user_name|VARCHAR(20)|NOT NULL|ログイン時に使用する。アルファベット小文字のユーザ名。|
 |hashed_pw|VARCHAR(45)|NOT NULL|ハッシュ化されたパスワード|
+|mail|VARCHAR(50)|NOT NULL|メールアドレス。パスワード忘れた場合にメールを送る。ログインにも使える。|
 |sex|VARCHAR(10)|NOT NULL|性別|
 |auth|INT|NOT NULL, DEFAULT 0|権限(*表の下に詳細を記載)|
 |birth_ymd|DATE||生年月日|
