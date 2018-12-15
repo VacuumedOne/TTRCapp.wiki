@@ -11,7 +11,7 @@ npm start
 |:---:|:---|:---|
 |GET|/|Expressにごあいさつ|
 |POST|/user/register/api|新規ユーザ情報をPOST|
-|POST|/user/get/api|ユーザ名とパスワードをPOSTして、ユーザ情報入手(ログイン時に使う)|
+|POST|/user/login/api|ユーザ名とパスワードをPOSTして、ユーザ情報入手(ログイン時に使う)|
 |POST|/user/delete/api|ユーザを削除(ユーザ退会)|
 |POST|/user/update/api|ユーザ情報を更新|
 |POST|/record/register/api|情報のPOST|
