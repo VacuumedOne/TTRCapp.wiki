@@ -10,13 +10,19 @@ npm start
 |method|URL|説明|
 |:---:|:---|:---|
 |GET|/|Expressにごあいさつ|
+|POST|/test/post/api|テスト用。POSTされた内容をそのまま表示する。|
 |POST|/user/register/api|新規ユーザ情報をPOST|
 |POST|/user/login/api|ユーザ名とパスワードをPOSTして、ユーザ情報入手(ログイン時に使う)|
 |POST|/user/delete/api|ユーザを削除(ユーザ退会)|
 |POST|/user/update/api|ユーザ情報を更新|
+|POST|/recordgroup/register/api|レコードグループの追加|
+|GET|/recordgroup/list/api|レコードグループの全取得|
+|POST|/recorditem/register/api|レコードアイテムの追加|
+|POST|/recorditem/list/api|レコードグループを指定して、対応する全てのレコードアイテムを取得|
 |POST|/record/register/api|情報のPOST|
 |POST|/record/delete/api|記録の削除|
-|POST|/test/post/api|テスト用。POSTされた内容をそのまま表示する。|
+
+
 
 ---
 ---
