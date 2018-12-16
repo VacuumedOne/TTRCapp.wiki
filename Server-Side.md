@@ -14,6 +14,7 @@ npm start
 |POST|/user/register/api|新規ユーザ情報をPOST|
 |POST|/user/login/api|ユーザ名とパスワードをPOSTして、ユーザ情報入手(ログイン時に使う)|
 |POST|/user/delete/api|ユーザを削除(ユーザ退会)|
+|GET|/user/list/api|ユーザを全取得|
 |POST|/user/update/api|ユーザ情報を更新|
 |POST|/recordgroup/register/api|レコードグループの追加|
 |GET|/recordgroup/list/api|レコードグループの全取得|
