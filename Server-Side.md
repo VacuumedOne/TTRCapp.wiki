@@ -1,6 +1,6 @@
 # サーバー側の設計
 
-# 起動
+## 起動
 まず、terminal上で/TTRCapp/serverに移動し、サーバを起動する。
 ```
 npm start
