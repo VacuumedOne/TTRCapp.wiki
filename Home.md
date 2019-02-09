@@ -5,3 +5,5 @@ Welcome to the TTRCapp wiki!
 [クライアントサイド概要](https://github.com/VacuumedOne/TTRCapp/wiki/Client-Side)
 
 [クライアントサイドの記録閲覧について](https://github.com/VacuumedOne/TTRCapp/wiki/記録閲覧の項目)
+
+[LINEbot連携](https://github.com/VacuumedOne/TTRCapp/wiki/LINEbot連携)
